@@ -1,4 +1,4 @@
-# Simple Channel History
+# Simple Channel and Code Template History
 
 **Version 2.0.0** | **For Open Integration Engine 4.5.2 and Later**
 
