@@ -22,7 +22,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.0.0 |
+| Plugin Version | 2.0.1 |
 | Minimum OIE Version | 4.5.2 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |
