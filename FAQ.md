@@ -57,3 +57,6 @@ A: Yes. Multiple users can view history and diffs concurrently. However, revert 
 **Q: Does the plugin work with channel groups?**
 
 A: The plugin tracks individual channels, not channel groups. Each channel within a group maintains its own independent history.
+
+---
+[← Troubleshooting](Troubleshooting) | [Next: Quick Reference →](Quick-Reference)

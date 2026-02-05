@@ -89,3 +89,6 @@ When reverting a code template, be aware that channels referencing the code temp
 **Concurrent Edit Consideration:**
 
 If another user is editing the same channel or code template, reverting may cause conflicts. Coordinate with team members when performing revert operations on shared configurations.
+
+---
+[← Comparing Versions](Comparing-Versions) | [Next: Managing Storage →](Managing-Storage)

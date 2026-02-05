@@ -35,3 +35,6 @@ When restoring from a database backup:
 **Backup Sizing:**
 
 Account for history table growth when planning backup storage. History tables may grow significantly over time, especially in environments with frequent configuration changes.
+
+---
+[← Managing Storage](Managing-Storage) | [Next: Troubleshooting →](Troubleshooting)

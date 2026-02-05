@@ -28,3 +28,6 @@ Simple Channel History supports all database platforms supported by OIE:
 | Apache Derby | Embedded (included with OIE) |
 
 The plugin automatically detects the database platform and applies the appropriate schema during initialization.
+
+---
+[← Home](Home) | [Next: Installation →](Installation)

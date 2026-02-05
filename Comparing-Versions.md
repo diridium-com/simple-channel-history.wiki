@@ -79,3 +79,6 @@ The diff viewer features synchronized scrolling:
 
 - Click the **X** button in the window title bar
 - Press the **Escape** key
+
+---
+[← Getting Started](Getting-Started) | [Next: Reverting →](Reverting)

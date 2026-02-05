@@ -66,3 +66,6 @@ Maintain a record of when pruning was performed and what retention threshold was
 **Consider Selective Pruning:**
 
 Rather than pruning all channels uniformly, consider retaining longer history for critical channels while pruning more aggressively on development or test channels.
+
+---
+[← Reverting](Reverting) | [Next: Administration →](Administration)

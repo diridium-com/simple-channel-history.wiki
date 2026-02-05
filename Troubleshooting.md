@@ -35,3 +35,6 @@
 |-------|----------|
 | Only one revision exists | Cannot prune when only one revision exists |
 | Oldest revision selected | Select a newer revision; prune deletes revisions older than selected |
+
+---
+[← Administration](Administration) | [Next: FAQ →](FAQ)

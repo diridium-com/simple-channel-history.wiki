@@ -28,3 +28,6 @@
 1. Right-click revision to keep
 2. Select "Prune older revisions"
 3. Confirm
+
+---
+[← FAQ](FAQ) | [Next: REST API →](REST-API)

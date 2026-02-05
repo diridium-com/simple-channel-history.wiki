@@ -135,3 +135,6 @@ POST /api/extensions/simple-channel-history/pruneCodeTemplateHistory?codeTemplat
 - `revision` (required): Keep this revision and newer; delete older
 
 **Response:** Number of revisions deleted
+
+---
+[← Quick Reference](Quick-Reference) | [Home](Home)

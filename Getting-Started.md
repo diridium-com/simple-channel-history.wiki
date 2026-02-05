@@ -84,3 +84,6 @@ The Date column uses intelligent formatting for readability:
 **User Attribution:**
 
 The User column displays the username of the OIE user who saved the revision. This information is captured from the authenticated session at the time of the save operation.
+
+---
+[← Installation](Installation) | [Next: Comparing Versions →](Comparing-Versions)

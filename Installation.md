@@ -65,3 +65,6 @@ The initialization process:
 5. Creates necessary indexes for performance
 
 This process occurs only once. Subsequent server startups detect the existing tables and skip initialization.
+
+---
+[← System Requirements](System-Requirements) | [Next: Getting Started →](Getting-Started)
