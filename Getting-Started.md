@@ -14,7 +14,7 @@ Channel history may be accessed from two locations within OIE Administrator.
 
 4. Click **View History**.
 
-<img src="images/2.png" alt="Channel Tasks panel showing View History option">
+<img src="images/2.png" alt="Channel Tasks panel showing View History option" width="150">
 
 **Method 2: Context Menu**
 
