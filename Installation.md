@@ -6,7 +6,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 **Prerequisites:**
 - Administrative access to OIE Administrator
-- The Simple Channel History plugin package file (`simple-channel-history-2.0.0.zip`)
+- The Simple Channel History plugin package file (`simple-channel-history-2.0.1.zip`)
 
 **Procedure:**
 
@@ -18,7 +18,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 4. Click the **Install Extension** button (or **Browse** to locate the file).
 
-5. Select the `simple-channel-history-2.0.0.zip` file from your local system.
+5. Select the `simple-channel-history-2.0.1.zip` file from your local system.
 
 6. Click **Open** to upload the plugin package.
 
