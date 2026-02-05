@@ -14,7 +14,7 @@ Channel history may be accessed from two locations within OIE Administrator.
 
 4. Click **View History**.
 
-![Channel Tasks panel showing View History option](images/2.png)
+<img src="images/2.png" alt="Channel Tasks panel showing View History option">
 
 **Method 2: Context Menu**
 
@@ -24,7 +24,7 @@ Channel history may be accessed from two locations within OIE Administrator.
 
 3. Select **View History** from the context menu.
 
-![Right-click context menu showing View History option](images/3.jpg)
+<img src="images/3.jpg" alt="Right-click context menu showing View History option" width="350">
 
 ## Accessing Code Template History
 
@@ -44,7 +44,7 @@ Code template history follows a similar access pattern.
 
 The History Dialog presents a table of all saved revisions for the selected channel or code template.
 
-![History Dialog showing revision table](images/4.jpg)
+<img src="images/4.jpg" alt="History Dialog showing revision table" width="600">
 
 **Dialog Components:**
 

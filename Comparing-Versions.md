@@ -40,7 +40,7 @@ The newer revision appears on the left panel, and the older revision appears on 
 
 The diff viewer window presents a comprehensive comparison interface.
 
-![Diff viewer showing side-by-side comparison with color-coded changes](images/5.jpg)
+<img src="images/5.jpg" alt="Diff viewer showing side-by-side comparison with color-coded changes" width="800">
 
 ### Color Coding Reference
 

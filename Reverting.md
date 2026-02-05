@@ -21,7 +21,7 @@ The revert function restores a channel or code template to a previously saved st
 
 4. A confirmation dialog appears:
 
-   ![Revert confirmation dialog](images/6.jpg)
+   <img src="images/6.jpg" alt="Revert confirmation dialog" width="400">
 
 5. Click **Yes** to proceed with the revert, or **No** to cancel.
 
@@ -58,7 +58,7 @@ Understanding the revert process helps set appropriate expectations:
 
 3. **Description Annotation**: The channel or code template description is updated with a revert history block:
 
-   ![Revert history in channel description](images/11.png)
+   <img src="images/11.png" alt="Revert history in channel description" width="700">
 
    **Important:** Do not edit or delete the `--- BEGIN REVERT HISTORY ---` and `--- END REVERT HISTORY ---` tags. The plugin uses these markers to track revert history. You may add your own notes outside of these tags.
 

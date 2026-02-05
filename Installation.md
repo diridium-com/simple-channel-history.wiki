@@ -36,7 +36,7 @@ Simple Channel History may also be installed via the command line. Consult the O
 
 After installation and server restart, verify that Simple Channel History is properly installed:
 
-![Extensions page showing Simple Channel History installed](images/1.jpg)
+<img src="images/1.jpg" alt="Extensions page showing Simple Channel History installed" width="700">
 
 1. Open OIE Administrator and connect to your server.
 
