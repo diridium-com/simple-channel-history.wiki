@@ -19,9 +19,9 @@ The revert function restores a channel or code template to a previously saved st
 
 3. Click the **Revert to Selected** button.
 
-4. A confirmation dialog appears with the following message:
+4. A confirmation dialog appears:
 
-   > "Are you sure you want to revert to revision [N]? This will replace the current channel configuration with the selected revision. The current version will be preserved in history."
+   ![Revert confirmation dialog](images/6.jpg)
 
 5. Click **Yes** to proceed with the revert, or **No** to cancel.
 
@@ -56,9 +56,11 @@ Understanding the revert process helps set appropriate expectations:
    - The timestamp reflects the current time
    - The revision number increments (does not reuse the old number)
 
-3. **Description Annotation**: The channel or code template description is appended with a note:
+3. **Description Annotation**: The channel or code template description is updated with a revert history block:
 
-   > "Reverted to revision [N]"
+   ![Revert history in channel description](images/11.png)
+
+   **Important:** Do not edit or delete the `--- BEGIN REVERT HISTORY ---` and `--- END REVERT HISTORY ---` tags. The plugin uses these markers to track revert history. You may add your own notes outside of these tags.
 
 4. **Save Operation**: The restored configuration is saved through the normal save process.
 

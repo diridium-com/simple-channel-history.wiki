@@ -40,6 +40,8 @@ The newer revision appears on the left panel, and the older revision appears on 
 
 The diff viewer window presents a comprehensive comparison interface.
 
+![Diff viewer showing side-by-side comparison with color-coded changes](images/5.jpg)
+
 ### Color Coding Reference
 
 The diff viewer uses color coding to identify different types of changes:

@@ -25,9 +25,11 @@ The prune function removes old revisions to reclaim database storage while prese
 
 4. Select **Prune older revisions**.
 
+![Prune context menu](images/7.jpg)
+
 5. A confirmation dialog appears indicating the number of revisions that will be deleted:
 
-   > "This will permanently delete [N] revision(s) older than the selected revision. This action cannot be undone. Continue?"
+   ![Prune confirmation dialog](images/8.jpg)
 
 6. Click **Yes** to proceed with the prune, or **No** to cancel.
 
