@@ -2,7 +2,7 @@
 
 **Q: Does Simple Channel History capture history for channels that existed before the plugin was installed?**
 
-A: No. History capture begins when the plugin is installed and the server is restarted. Existing channels will begin accumulating history with their next save operation. To create an initial history entry for existing channels, open each channel and save it (even without changes).
+A: No. History capture begins when the plugin is installed and the server is restarted. Existing channels will begin accumulating history with their next save operation. To create an initial history entry for existing channels, open each channel and save it (even without changes). Note that the first captured revision for pre-existing channels will typically show as Rev 2 (or higher), since OIE has already incremented the channel's internal revision number before the plugin was installed.
 
 ---
 
