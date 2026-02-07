@@ -40,6 +40,8 @@ The older revision appears on the left panel, and the newer revision appears on 
 
 When comparing channel revisions, the diff viewer presents a **decomposed component view** that breaks the channel into individual components for targeted review.
 
+<img src="images/5.jpg" alt="Decomposed component diff view with tree navigation and side-by-side comparison" width="800">
+
 ### Component Tree
 
 The left side of the diff window displays a navigable tree of all channel components, organized by:
@@ -82,8 +84,6 @@ Click the **Show Raw XML** button at the top of the diff window to switch to a f
 Code template comparisons display a standard side-by-side diff of the full XML content, as code templates are not decomposed into sub-components.
 
 ## Understanding the Diff Display
-
-<img src="images/5.jpg" alt="Diff viewer showing side-by-side comparison with color-coded changes" width="800">
 
 ### Color Coding Reference
 
