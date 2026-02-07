@@ -34,45 +34,92 @@ To compare any two revisions, regardless of their position in the history:
 
 6. The diff viewer opens, displaying both selected revisions.
 
-The newer revision appears on the left panel, and the older revision appears on the right panel.
+The older revision appears on the left panel, and the newer revision appears on the right panel.
+
+## Channel Diff: Decomposed Component View
+
+When comparing channel revisions, the diff viewer presents a **decomposed component view** that breaks the channel into individual components for targeted review.
+
+### Component Tree
+
+The left side of the diff window displays a navigable tree of all channel components, organized by:
+
+- **Channel Properties** — channel-level configuration (everything outside connectors and scripts)
+- **Channel Scripts** — preprocessing, postprocessing, deploy, and undeploy scripts
+- **Source Connector** — configuration, scripts, filter steps, transformer steps, and plugin properties
+- **Destination Connectors** — each destination with its own configuration, scripts, filter/transformer/response transformer steps, and plugin properties
+
+Each component in the tree displays a colored circle icon indicating its change status:
+
+| Icon Color | Meaning |
+|------------|---------|
+| Orange | Modified between versions |
+| Red | Removed in the newer version |
+| Green | Added in the newer version |
+| Gray | Unchanged between versions |
+
+Group nodes (e.g., "Source Connector", "Filter") inherit the most significant change status of their children.
+
+### Filtering and Labels
+
+Two checkboxes at the bottom of the tree panel control the display:
+
+- **Show Changed Only** — hides unchanged components, showing only items that differ between versions
+- **Show Labels** — appends text labels such as "(changed)", "(added)", or "(removed)" to tree node names
+
+### Viewing Component Diffs
+
+Click any leaf node in the tree to display its side-by-side diff in the right panel. The tree automatically selects the first changed component when the view opens.
+
+A summary line below the tree shows the count of changed components (e.g., "3 of 12 components changed").
+
+### Raw XML View
+
+Click the **Show Raw XML** button at the top of the diff window to switch to a full raw XML diff of the entire channel. Click **Show Component View** to return to the decomposed view.
+
+## Code Template Diff
+
+Code template comparisons display a standard side-by-side diff of the full XML content, as code templates are not decomposed into sub-components.
 
 ## Understanding the Diff Display
-
-The diff viewer window presents a comprehensive comparison interface.
 
 <img src="images/5.jpg" alt="Diff viewer showing side-by-side comparison with color-coded changes" width="800">
 
 ### Color Coding Reference
 
-The diff viewer uses color coding to identify different types of changes:
+The diff viewer uses a git-style two-color scheme:
 
 | Color | Meaning |
 |-------|---------|
 | Light Green | Line added in the newer version |
 | Light Red | Line deleted from the older version |
-| Light Yellow | Line modified (shown in left panel - newer version) |
-| Light Blue | Line modified (shown in right panel - older version) |
+| Light Green (right panel) | Modified line — new version |
+| Light Red (left panel) | Modified line — old version |
+| Darker Green highlight | Changed characters within a modified line (new) |
+| Darker Red highlight | Changed characters within a modified line (old) |
 | White | Line unchanged between versions |
+
+Word-level (character-level) highlighting is applied within modified lines, making it easy to identify exactly what changed without reading the entire line.
 
 ### Navigating the Diff Viewer
 
 **Header Section:**
 
 The top of the diff viewer displays metadata for both versions:
-- Left side: Newer revision number, user, and timestamp
-- Right side: Older revision number, user, and timestamp
+- Left side: Older revision number, user, and timestamp
+- Right side: Newer revision number, user, and timestamp
 
 **Content Panels:**
 
-- Left panel: Content of the newer (later) revision
-- Right panel: Content of the older (earlier) revision
+- Left panel: Content of the older (earlier) revision
+- Right panel: Content of the newer (later) revision
 - Both panels display line numbers for reference
 
 **Scrolling:**
 
 The diff viewer features synchronized scrolling:
 - Vertical scrolling in either panel scrolls both panels together
-- Horizontal scrolling operates independently in each panel
+- Horizontal scrolling in either panel scrolls both panels together
 - Use the mouse wheel or scroll bars to navigate
 
 **Closing the Diff Viewer:**

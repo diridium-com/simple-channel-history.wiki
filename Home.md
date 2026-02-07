@@ -1,6 +1,6 @@
 # Simple Channel and Code Template History
 
-**Version 2.0.1** | **For Open Integration Engine 4.5.2 and Later**
+**Version 2.5.0** | **For Open Integration Engine 4.5.2 and Later**
 
 Simple Channel History is a plugin for Open Integration Engine (OIE) that provides automatic version control and history tracking for Channels and Code Templates. The plugin captures every saved version of your integration configurations, enabling you to review changes over time, compare different versions side-by-side, and restore previous versions when needed.
 
@@ -10,7 +10,9 @@ This capability addresses a critical need in integration environments where conf
 
 - **Automatic Version Capture**: Every channel and code template save operation automatically creates a new revision in the history database. No manual action is required to preserve versions.
 
-- **Side-by-Side Comparison**: A built-in diff viewer displays two versions simultaneously with color-coded highlighting to identify additions, deletions, and modifications.
+- **Decomposed Component View**: Channel diffs are broken down into individual components — channel scripts, connector configurations, filter/transformer steps, and plugin properties — displayed in a navigable tree with color-coded change indicators.
+
+- **Side-by-Side Comparison**: A built-in diff viewer displays two versions simultaneously with color-coded highlighting, including word-level inline highlighting to pinpoint exact changes within modified lines.
 
 - **One-Click Revert**: Restore any channel or code template to a previous version with a single action. The system preserves the current version in history before applying the revert.
 
@@ -22,7 +24,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.0.1 |
+| Plugin Version | 2.5.0 |
 | Minimum OIE Version | 4.5.2 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |
