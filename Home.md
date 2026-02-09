@@ -1,6 +1,6 @@
 # Simple Channel and Code Template History
 
-**Version 2.5.0** | **For Open Integration Engine 4.5.2 and Later**
+**Version 2.5.1** | **For Open Integration Engine 4.5.2 and Later**
 
 Simple Channel History is a plugin for Open Integration Engine (OIE) that provides automatic version control and history tracking for Channels and Code Templates. The plugin captures every saved version of your integration configurations, enabling you to review changes over time, compare different versions side-by-side, and restore previous versions when needed.
 
@@ -10,7 +10,11 @@ This capability addresses a critical need in integration environments where conf
 
 - **Automatic Version Capture**: Every channel and code template save operation automatically creates a new revision in the history database. No manual action is required to preserve versions.
 
-- **Decomposed Component View**: Channel diffs are broken down into individual components — channel scripts, connector configurations, filter/transformer steps, and plugin properties — displayed in a navigable tree with color-coded change indicators.
+- **Decomposed Component View**: Channel diffs are broken down into individual components — channel scripts, connector configurations, filter/transformer steps, and plugin properties — displayed in a navigable tree with color-coded change indicators. Destination components are matched by their internal ID, so renaming a destination shows the actual changes rather than a deletion and addition.
+
+- **Step Reorder Detection**: When filter, transformer, or response transformer steps are reordered without other changes, the tree displays a "(steps reordered)" hint on the affected group node.
+
+- **Destination Order Detection**: A dedicated "Destination Order" component shows changes in the ordering of destination connectors.
 
 - **Side-by-Side Comparison**: A built-in diff viewer displays two versions simultaneously with color-coded highlighting, including word-level inline highlighting to pinpoint exact changes within modified lines.
 
@@ -24,7 +28,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.5.0 |
+| Plugin Version | 2.5.1 |
 | Minimum OIE Version | 4.5.2 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |
@@ -32,9 +36,9 @@ This capability addresses a critical need in integration environments where conf
 
 ## License
 
-Simple Channel History is released under the Apache License, Version 2.0. You may obtain a copy of the license at:
+Simple Channel History is released under the Mozilla Public License, Version 2.0 (MPL-2.0). You may obtain a copy of the license at:
 
-http://www.apache.org/licenses/LICENSE-2.0
+https://www.mozilla.org/en-US/MPL/2.0/
 
 ---
 [Next: System Requirements →](System-Requirements)

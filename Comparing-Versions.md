@@ -62,6 +62,18 @@ Each component in the tree displays a colored circle icon indicating its change 
 
 Group nodes (e.g., "Source Connector", "Filter") inherit the most significant change status of their children.
 
+### Destination Rename Handling
+
+Destination components are matched by their internal metaDataId, not by name. If you rename a destination connector between versions, the diff viewer shows the actual configuration changes rather than displaying the old name as "removed" and the new name as "added". The tree always displays the newer destination name.
+
+### Step Reorder Detection
+
+When filter, transformer, or response transformer steps are reordered without any content changes, the sub-group node displays a "(steps reordered)" hint. Individual steps will still show as modified (since their position changed), but the hint confirms that no content was added, removed, or altered — only the ordering changed.
+
+### Destination Order
+
+A "Destination Order" component at the top of the tree shows the ordering of destination connectors. If destinations were reordered between versions, this component highlights the change.
+
 ### Filtering and Labels
 
 Two checkboxes at the bottom of the tree panel control the display:

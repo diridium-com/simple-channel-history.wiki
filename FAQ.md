@@ -48,6 +48,18 @@ A: History is associated with the channel's internal identifier (UUID), not its 
 
 ---
 
+**Q: What happens when I rename a destination connector?**
+
+A: Destination components are matched by their internal metaDataId, so renaming a destination shows the actual changes in the diff viewer rather than appearing as a deletion and addition. The tree displays the newer destination name.
+
+---
+
+**Q: How does the plugin handle reordered filter or transformer steps?**
+
+A: When steps are reordered without content changes, the sub-group node displays a "(steps reordered)" hint. Individual steps will still appear as modified due to their changed position, but the hint confirms only the ordering changed.
+
+---
+
 **Q: Can multiple users access history simultaneously?**
 
 A: Yes. Multiple users can view history and diffs concurrently. However, revert and prune operations should be coordinated to avoid conflicts.
