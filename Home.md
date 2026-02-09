@@ -34,6 +34,10 @@ This capability addresses a critical need in integration environments where conf
 | Original Author | Kiran Ayyagari |
 | Current Maintainer | Diridium Technologies Inc. |
 
+## Acknowledgments
+
+Simple Channel History is based on the original [git-ext](https://github.com/kayyagari/git-ext) plugin by Kiran Ayyagari. His work laid the foundation for this project, and we are grateful for his contribution to the OIE community.
+
 ## License
 
 Simple Channel History is released under the Mozilla Public License, Version 2.0 (MPL-2.0). You may obtain a copy of the license at:
