@@ -89,4 +89,10 @@ A: When a channel or code template is deleted, the plugin saves a final XML snap
 A: Yes. In the Deleted Items settings panel, Ctrl+Click to select exactly two items of the same type (both channels or both code templates), then click **Show Diff**. The older item appears on the left and the newer on the right. Channel diffs use the decomposed component view; code template diffs use a raw XML comparison.
 
 ---
+
+**Q: Is there a configuration option to limit the number of revisions kept?**
+
+A: No. The plugin does not have a setting to automatically cap the number of revisions retained. However, you can always prune older revisions manually. Open the history dialog for a channel or code template, select the oldest revision you want to keep, and click **Prune** to remove all earlier revisions.
+
+---
 [← Troubleshooting](Troubleshooting) | [Next: Quick Reference →](Quick-Reference)
