@@ -136,5 +136,105 @@ POST /api/extensions/simple-channel-history/pruneCodeTemplateHistory?codeTemplat
 
 **Response:** Number of revisions deleted
 
+## Deleted Items
+
+### Get Deleted Channels
+
+Retrieves a list of all deleted channel snapshots.
+
+```
+GET /api/extensions/simple-channel-history/deletedChannels
+```
+
+**Parameters:** None
+
+**Response:** List of deleted channel metadata objects
+
+**Permission:** `CHANNELS_MANAGE`
+
+---
+
+### Get Deleted Channel Content
+
+Retrieves the full XML of a deleted channel snapshot.
+
+```
+GET /api/extensions/simple-channel-history/deletedChannelContent?id={id}
+```
+
+**Parameters:**
+- `id` (required): The database row ID of the deleted channel snapshot
+
+**Response:** Channel XML string
+
+**Permission:** `CHANNELS_MANAGE`
+
+---
+
+### Purge Deleted Channel
+
+Permanently removes a deleted channel snapshot.
+
+```
+POST /api/extensions/simple-channel-history/purgeDeletedChannel?id={id}
+```
+
+**Parameters:**
+- `id` (required): The database row ID of the deleted channel snapshot
+
+**Response:** Boolean indicating success
+
+**Permission:** `CHANNELS_MANAGE`
+
+---
+
+### Get Deleted Code Templates
+
+Retrieves a list of all deleted code template snapshots.
+
+```
+GET /api/extensions/simple-channel-history/deletedCodeTemplates
+```
+
+**Parameters:** None
+
+**Response:** List of deleted code template metadata objects
+
+**Permission:** `CODE_TEMPLATES_MANAGE`
+
+---
+
+### Get Deleted Code Template Content
+
+Retrieves the full XML of a deleted code template snapshot.
+
+```
+GET /api/extensions/simple-channel-history/deletedCodeTemplateContent?id={id}
+```
+
+**Parameters:**
+- `id` (required): The database row ID of the deleted code template snapshot
+
+**Response:** Code template XML string
+
+**Permission:** `CODE_TEMPLATES_MANAGE`
+
+---
+
+### Purge Deleted Code Template
+
+Permanently removes a deleted code template snapshot.
+
+```
+POST /api/extensions/simple-channel-history/purgeDeletedCodeTemplate?id={id}
+```
+
+**Parameters:**
+- `id` (required): The database row ID of the deleted code template snapshot
+
+**Response:** Boolean indicating success
+
+**Permission:** `CODE_TEMPLATES_MANAGE`
+
 ---
 [← Quick Reference](Quick-Reference) | [Home](Home)

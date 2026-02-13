@@ -8,7 +8,7 @@ A: No. History capture begins when the plugin is installed and the server is res
 
 **Q: Can I restore a deleted channel from history?**
 
-A: No. Simple Channel History tracks revisions of existing channels but does not provide a mechanism to restore channels that have been deleted from OIE. Consider using OIE's channel export feature to maintain backups of critical channels.
+A: Yes. Starting with version 2.6.0, the plugin automatically saves a final XML snapshot when a channel or code template is deleted. Navigate to **Settings** > **Channel History: Deleted Items** to browse deleted items, download their XML, and re-import them into OIE. For versions prior to 2.6.0, deleted channels cannot be recovered from history.
 
 ---
 
@@ -69,6 +69,24 @@ A: Yes. Multiple users can view history and diffs concurrently. However, revert 
 **Q: Does the plugin work with channel groups?**
 
 A: The plugin tracks individual channels, not channel groups. Each channel within a group maintains its own independent history.
+
+---
+
+**Q: How long are deleted item snapshots kept?**
+
+A: Deleted item snapshots are kept indefinitely until manually purged by an administrator. There is no automatic expiration or retention policy for deleted items.
+
+---
+
+**Q: What happens to revision history when a channel is deleted?**
+
+A: When a channel or code template is deleted, the plugin saves a final XML snapshot in the deleted items table and then removes the item's revision history from the history table. Only the final snapshot is retained.
+
+---
+
+**Q: Can I diff two deleted items?**
+
+A: Yes. In the Deleted Items settings panel, Ctrl+Click to select exactly two items of the same type (both channels or both code templates), then click **Show Diff**. The older item appears on the left and the newer on the right. Channel diffs use the decomposed component view; code template diffs use a raw XML comparison.
 
 ---
 [← Troubleshooting](Troubleshooting) | [Next: Quick Reference →](Quick-Reference)

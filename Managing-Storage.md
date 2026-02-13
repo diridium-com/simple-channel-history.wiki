@@ -67,5 +67,11 @@ Maintain a record of when pruning was performed and what retention threshold was
 
 Rather than pruning all channels uniformly, consider retaining longer history for critical channels while pruning more aggressively on development or test channels.
 
+## Deleted Item Snapshots
+
+In addition to revision history, the plugin stores a final XML snapshot whenever a channel or code template is deleted. These snapshots also consume database storage.
+
+Deleted item snapshots can be individually purged from the **Deleted Items** settings panel. See [Deleted Items](Deleted-Items) for details.
+
 ---
-[← Reverting](Reverting) | [Next: Administration →](Administration)
+[← Reverting](Reverting) | [Next: Deleted Items →](Deleted-Items)

@@ -6,7 +6,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 **Prerequisites:**
 - Administrative access to OIE Administrator
-- The Simple Channel History plugin package file (`simple-channel-history-2.5.1.zip`) or the latest version at https://github.com/pacmano1/simple-channel-history/releases
+- The Simple Channel History plugin package file (`simple-channel-history-2.6.0.zip`) or the latest version at https://github.com/pacmano1/simple-channel-history/releases
 
 **Procedure:**
 
@@ -18,7 +18,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 4. Click the **Install Extension** button (or **Browse** to locate the file).
 
-5. Select the `simple-channel-history-2.5.1.zip` file from your local system.
+5. Select the `simple-channel-history-2.6.0.zip` file from your local system.
 
 6. Click **Open** to upload the plugin package.
 
@@ -62,7 +62,9 @@ The initialization process:
 2. Executes the appropriate schema creation script
 3. Creates the `channel_history` table
 4. Creates the `code_template_history` table
-5. Creates necessary indexes for performance
+5. Creates the `deleted_channel` table
+6. Creates the `deleted_code_template` table
+7. Creates necessary indexes for performance
 
 This process occurs only once. Subsequent server startups detect the existing tables and skip initialization.
 

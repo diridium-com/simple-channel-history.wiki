@@ -29,5 +29,15 @@
 2. Select "Prune older revisions"
 3. Confirm
 
+### Deleted Items
+
+| Task | Steps |
+|------|-------|
+| View Deleted Items | Settings > "Channel History: Deleted Items" |
+| View deleted item XML | Double-click row in Deleted Items table |
+| Compare two deleted items | Ctrl+Click two rows of same type, click "Show Diff" |
+| Download XML | Select one row, click "Download XML" |
+| Purge a deleted item | Select one row, click "Purge", confirm |
+
 ---
 [← FAQ](FAQ) | [Next: REST API →](REST-API)
