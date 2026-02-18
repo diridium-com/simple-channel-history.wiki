@@ -1,6 +1,6 @@
 # Simple Channel and Code Template History
 
-**Version 2.6.0** | **For Open Integration Engine 4.5.2 and Later**
+**Version 2.6.1** | **For Open Integration Engine 4.5.2 and Later**
 
 Simple Channel History is a plugin for Open Integration Engine (OIE) that provides automatic version control and history tracking for Channels and Code Templates. Based on the original [git-ext](https://github.com/kayyagari/git-ext) plugin by Kiran Ayyagari, whose work made this project possible.
 
@@ -32,7 +32,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.6.0 |
+| Plugin Version | 2.6.1 |
 | Minimum OIE Version | 4.5.2 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |
