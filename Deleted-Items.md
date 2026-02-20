@@ -26,11 +26,11 @@ The table displays all saved deleted item snapshots with the following columns:
 | Deleted By | The username of the user who deleted the item |
 | Date Deleted | When the item was deleted |
 
-The table is sorted with the most recently deleted items first.
+Click any column header to sort the table by that column. By default, items are sorted with the most recently deleted first.
 
-**Filtering by Type:**
+**Filtering:**
 
-Use the filter dropdown above the table to show **All**, **Channels**, or **Code Templates**.
+Use the **Show** dropdown to filter by type: **All**, **Channels**, or **Code Templates**. Use the **Filter** text field to search by item name (case-insensitive). Both filters can be combined.
 
 ## Viewing a Deleted Item
 
