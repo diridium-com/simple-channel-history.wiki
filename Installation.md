@@ -6,7 +6,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 **Prerequisites:**
 - Administrative access to OIE Administrator
-- The Simple Channel History plugin package file (`simple-channel-history-2.6.2.zip`) or the latest version at https://github.com/pacmano1/simple-channel-history/releases
+- The Simple Channel History plugin package file (`simple-channel-history-2.6.2.zip`) or the latest version at https://github.com/diridium-com/simple-channel-history/releases
 
 **Procedure:**
 
