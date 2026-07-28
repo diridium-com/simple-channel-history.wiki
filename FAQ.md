@@ -12,6 +12,12 @@ A: Yes. Starting with version 2.6.0, the plugin automatically saves a final XML 
 
 ---
 
+**Q: Will I lose my history when upgrading the plugin or OIE?**
+
+A: No. History is stored in the OIE database, so it survives both plugin upgrades and OIE engine upgrades. Install the new plugin version directly over the old one. Do not uninstall first: explicitly uninstalling the plugin through the Extensions panel permanently deletes all stored history.
+
+---
+
 **Q: How much storage does history consume?**
 
 A: Storage depends on channel complexity and change frequency. A typical revision requires 10-100 KB. Monitor the channel_history and code_template_history tables to track actual consumption in your environment.

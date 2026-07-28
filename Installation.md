@@ -32,6 +32,23 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 Simple Channel History may also be installed via the command line. Consult the Open Integration Engine User Manual for command line installation procedures.
 
+## Upgrading
+
+To upgrade to a new version, install the new plugin package over the existing installation using the same procedure above, then restart the server. Do not uninstall the old version first.
+
+> **Warning:** Uninstalling the plugin through the Extensions panel permanently deletes all stored history, including channel revisions, code template revisions, and deleted item snapshots. Upgrades never touch your data. Always install the new version directly over the old one.
+
+### Upgrading OIE Itself
+
+History is stored in the OIE database, so it survives engine upgrades. After upgrading OIE, the previously installed plugin will not start, because each plugin release is built for a specific OIE version. This is expected and none of your history is lost. Install the plugin version that matches your new OIE version and restart the server.
+
+For example, when moving from OIE 4.5.2 to 4.6.0:
+
+1. Upgrade OIE. The existing plugin v2.6.2 will not start on 4.6.0.
+2. Install plugin v2.7.0 and restart the server. Do not uninstall v2.6.2 first.
+
+If you stand up 4.6.0 as a fresh installation rather than an in-place upgrade, point it at the same database. Your history will be available again as soon as the plugin is installed.
+
 ## Verifying Installation
 
 After installation and server restart, verify that Simple Channel History is properly installed:
