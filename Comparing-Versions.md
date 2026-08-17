@@ -140,4 +140,4 @@ The diff viewer features synchronized scrolling:
 - Press the **Escape** key
 
 ---
-[← Getting Started](Getting-Started) | [Next: Reverting →](Reverting)
+[← Web Administrator](Web-Administrator) | [Next: Reverting →](Reverting)

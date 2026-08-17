@@ -6,7 +6,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 **Prerequisites:**
 - Administrative access to OIE Administrator
-- The Simple Channel History plugin package file (`simple-channel-history-2.7.0.zip`) or the latest version at https://github.com/diridium-com/simple-channel-history/releases
+- The Simple Channel History plugin package file (`simple-channel-history-2.8.0.zip`) or the latest version at https://github.com/diridium-com/simple-channel-history/releases
 
 **Procedure:**
 
@@ -18,7 +18,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 4. Click the **Install Extension** button (or **Browse** to locate the file).
 
-5. Select the `simple-channel-history-2.7.0.zip` file from your local system.
+5. Select the `simple-channel-history-2.8.0.zip` file from your local system.
 
 6. Click **Open** to upload the plugin package.
 
@@ -45,7 +45,7 @@ History is stored in the OIE database, so it survives engine upgrades. After upg
 For example, when moving from OIE 4.5.2 to 4.6.0:
 
 1. Upgrade OIE. The existing plugin v2.6.2 will not start on 4.6.0.
-2. Install plugin v2.7.0 and restart the server. Do not uninstall v2.6.2 first.
+2. Install plugin v2.8.0 or later and restart the server. Do not uninstall the old version first.
 
 If you stand up 4.6.0 as a fresh installation rather than an in-place upgrade, point it at the same database. Your history will be available again as soon as the plugin is installed.
 
@@ -84,6 +84,10 @@ The initialization process:
 7. Creates necessary indexes for performance
 
 This process occurs only once. Subsequent server startups detect the existing tables and skip initialization.
+
+## Web Administrator UI
+
+The same ZIP carries the plugin's web administrator UI. No separate installation is needed: after the server restart, a web administrator connected to the engine discovers and loads it automatically, provided the [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.0.0) is installed on the engine. See [Web Administrator](Web-Administrator) for requirements and features. On servers without a web administrator the web UI files are simply never loaded.
 
 ---
 [← System Requirements](System-Requirements) | [Next: Getting Started →](Getting-Started)

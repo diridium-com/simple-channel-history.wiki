@@ -4,6 +4,7 @@
 * [[System Requirements]]
 * [[Installation]]
 * [[Getting Started]]
+* [[Web Administrator]]
 * [[Comparing Versions]]
 * [[Reverting]]
 * [[Managing Storage]]

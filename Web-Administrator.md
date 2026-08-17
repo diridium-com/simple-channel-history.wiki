@@ -1,0 +1,34 @@
+# Web Administrator
+
+As of version 2.8.0, every Simple Channel History feature is available in the OIE web administrator with full parity to the Swing Administrator. Both administrators read and write the same history data, so revisions captured in one are immediately visible in the other, and permissions and audit events behave identically.
+
+The web administrator UI was contributed by Chris Gibson, who also built the OIE web administrator itself and designed the extension framework that plugins like this one build on.
+
+## Requirements
+
+- OIE web administrator 4.6 or later
+- The [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.0.0) (v1.0.0 as of this writing) installed on the engine
+
+Nothing extra is installed on the web administrator side. The engine serves the plugin's web UI to any connected web administrator once the plugin is installed and the server restarted. Without a web administrator, the plugin works exactly as before from the Swing Administrator.
+
+## Viewing History
+
+Right-click a channel or code template, or use its tasks pane, and select **View History**. The revision table lists revision, user, and date, newest first.
+
+- Double-click a revision to compare it with the previous one
+- Ctrl/Cmd-click two revisions, then **Show Diff**, to compare any two versions
+- Select a single older revision and click **Revert to Selected** to restore it
+- Right-click a revision for the prune option, which deletes all older revisions
+
+## Comparing Versions
+
+Channel comparisons use the same decomposed component view as the Swing client: a navigable tree of channel scripts, source and destination connectors, filter/transformer/response transformer steps, connector plugins, and destination order, with color-coded change indicators, "(steps reordered)" hints, a Show Changed Only filter, and a raw XML toggle.
+
+The side-by-side panes render in the web administrator's Monaco diff viewer with inline highlighting. Script components are displayed with JavaScript syntax highlighting; everything else as XML. Code templates compare as a raw side-by-side diff.
+
+## Deleted Items
+
+**Settings** > **Channel History: Deleted Items** provides the final-snapshot browser: filter by type, search by name, sort by any column, and view, diff, download, or purge a snapshot. Select two items of the same type to compare them.
+
+---
+[← Getting Started](Getting-Started) | [Next: Comparing Versions →](Comparing-Versions)

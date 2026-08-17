@@ -1,6 +1,6 @@
 # Simple Channel and Code Template History
 
-**Version 2.7.0** | **For Open Integration Engine 4.6.0 and Later**
+**Version 2.8.0** | **For Open Integration Engine 4.6.0 and Later**
 
 > **Running OIE 4.5.2?** Use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2). It remains the supported release for OIE 4.5.2.
 
@@ -13,6 +13,8 @@ This capability addresses a critical need in integration environments where conf
 ## Key Features
 
 - **Automatic Version Capture**: Every channel and code template save operation automatically creates a new revision in the history database. No manual action is required to preserve versions.
+
+- **Both Administrators**: All features are available in the classic Swing Administrator and, as of version 2.8.0, in the OIE web administrator with full parity. See [Web Administrator](Web-Administrator) for details and requirements.
 
 - **Decomposed Component View**: Channel diffs are broken down into individual components — channel scripts, connector configurations, filter/transformer steps, and plugin properties — displayed in a navigable tree with color-coded change indicators. Destination components are matched by their internal ID, so renaming a destination shows the actual changes rather than a deletion and addition.
 
@@ -34,7 +36,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.7.0 |
+| Plugin Version | 2.8.0 |
 | Minimum OIE Version | 4.6.0 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |

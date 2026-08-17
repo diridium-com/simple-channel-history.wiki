@@ -13,6 +13,15 @@ To verify your OIE version:
 3. Select **About Mirth Connect** or **About Open Integration Engine**
 4. Note the version number displayed
 
+## Web Administrator (Optional)
+
+The plugin is safe to install whether or not the OIE web administrator is in use. All history features work as always from the Swing Administrator; the web UI portion of the plugin is simply never loaded until a web administrator is present.
+
+To use the plugin from the web administrator, you need:
+
+- OIE web administrator 4.6 or later
+- The [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.0.0) (v1.0.0 as of this writing) installed on the engine, which serves plugin web UIs to the web administrator
+
 ## Java Version
 
 The plugin requires Java 17 or later. OIE installations meeting the minimum version requirement typically include a compatible Java runtime.

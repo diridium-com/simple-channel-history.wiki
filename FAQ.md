@@ -12,6 +12,12 @@ A: Yes. Starting with version 2.6.0, the plugin automatically saves a final XML 
 
 ---
 
+**Q: Does the plugin work in the OIE web administrator?**
+
+A: Yes, as of version 2.8.0, with full feature parity. The web UI requires the OIE web administrator 4.6+ and the Web Support plugin on the engine; see [Web Administrator](Web-Administrator). The plugin is safe to install whether or not a web administrator is in use.
+
+---
+
 **Q: Will I lose my history when upgrading the plugin or OIE?**
 
 A: No. History is stored in the OIE database, so it survives both plugin upgrades and OIE engine upgrades. Install the new plugin version directly over the old one. Do not uninstall first: explicitly uninstalling the plugin through the Extensions panel permanently deletes all stored history.
