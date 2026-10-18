@@ -6,7 +6,7 @@ The recommended installation method uses the OIE Administrator's built-in extens
 
 **Prerequisites:**
 - Administrative access to OIE Administrator
-- The Simple Channel History plugin package file (`simple-channel-history-2.8.0.zip`) or the latest version at https://github.com/diridium-com/simple-channel-history/releases
+- The Simple Channel History plugin package file (`simple-channel-history-2.9.0.zip`) or the latest version at https://github.com/diridium-com/simple-channel-history/releases
 
 **Procedure:**
 
@@ -42,12 +42,14 @@ To upgrade to a new version, install the new plugin package over the existing in
 
 History is stored in the OIE database, so it survives engine upgrades. After upgrading OIE, the previously installed plugin will not start, because each plugin release is built for a specific OIE version. This is expected and none of your history is lost. Install the plugin version that matches your new OIE version and restart the server.
 
-For example, when moving from OIE 4.5.2 to 4.6.0:
+For example, when moving from OIE 4.6.0 to 4.7.0:
 
-1. Upgrade OIE. The existing plugin v2.6.2 will not start on 4.6.0.
-2. Install plugin v2.8.0 or later and restart the server. Do not uninstall the old version first.
+1. Upgrade OIE. The existing plugin v2.8.1 will not start on 4.7.0.
+2. Install plugin v2.9.0 and restart the server. Do not uninstall the old version first.
 
-If you stand up 4.6.0 as a fresh installation rather than an in-place upgrade, point it at the same database. Your history will be available again as soon as the plugin is installed.
+If you use Role-Based Access Control, install its release for 4.7.0 in the same maintenance window: 4.7.0 skips the older rbac release too, and without rbac every user has full access.
+
+If you stand up 4.7.0 as a fresh installation rather than an in-place upgrade, point it at the same database. Your history will be available again as soon as the plugin is installed.
 
 ## Verifying Installation
 

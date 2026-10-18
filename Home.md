@@ -1,8 +1,8 @@
 # Simple Channel and Code Template History
 
-**Version 2.8.0** | **For Open Integration Engine 4.6.0 and Later**
+**Version 2.9.0** | **For Open Integration Engine 4.7.0**
 
-> **Running OIE 4.5.2?** Use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2). It remains the supported release for OIE 4.5.2. Note that v2.6.2 is Swing Administrator only: the web administrator UI requires OIE 4.6.0+ and plugin 2.8.0+.
+> **Running an older OIE?** Each release loads only on the OIE version it was built for. For OIE 4.6.0, use [v2.8.1](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.8.1). For OIE 4.5.2, use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2), which is Swing Administrator only: the web administrator UI needs plugin 2.8.0 or later.
 
 Simple Channel History is a plugin for Open Integration Engine (OIE) that provides automatic version control and history tracking for Channels and Code Templates. Based on the original [git-ext](https://github.com/kayyagari/git-ext) plugin by Kiran Ayyagari, whose work made this project possible.
 
@@ -36,8 +36,8 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.8.0 |
-| Minimum OIE Version | 4.6.0 |
+| Plugin Version | 2.9.0 |
+| OIE Version | 4.7.0 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |
 | Current Maintainer | Diridium Technologies Inc. |

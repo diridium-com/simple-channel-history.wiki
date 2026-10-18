@@ -2,9 +2,9 @@
 
 ## Open Integration Engine Version
 
-Simple Channel History requires Open Integration Engine version 4.6.0 or later. The plugin utilizes APIs and extension points that may not be available in earlier versions.
+Simple Channel History 2.9.0 requires Open Integration Engine 4.7.0. The engine loads a plugin only on the exact OIE version it was built for, so each OIE release has its own plugin release.
 
-Running OIE 4.5.2? Use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2) — the last release supporting 4.5.2. v2.6.2 is Swing Administrator only: the web administrator UI requires OIE 4.6.0+ and plugin 2.8.0+.
+For OIE 4.6.0, use [v2.8.1](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.8.1). For OIE 4.5.2, use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2), which is Swing Administrator only: the web administrator UI needs plugin 2.8.0 or later.
 
 To verify your OIE version:
 
@@ -20,7 +20,7 @@ The plugin is safe to install whether or not the OIE web administrator is in use
 To use the plugin from the web administrator, you need:
 
 - OIE web administrator 4.6 or later
-- The [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.0.0) (v1.0.0 as of this writing) installed on the engine, which serves plugin web UIs to the web administrator
+- A [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases) release for your OIE version, installed on the engine, which serves plugin web UIs to the web administrator
 
 ## Java Version
 

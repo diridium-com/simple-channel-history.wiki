@@ -7,7 +7,7 @@ The web administrator UI was contributed by Chris Gibson, who also built the OIE
 ## Requirements
 
 - OIE web administrator 4.6 or later
-- The [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases/tag/v1.0.0) (v1.0.0 as of this writing) installed on the engine
+- A [Web Support plugin](https://github.com/gibson9583/oie-web-support-plugin/releases) release for your OIE version, installed on the engine
 
 Nothing extra is installed on the web administrator side. The engine serves the plugin's web UI to any connected web administrator once the plugin is installed and the server restarted. Without a web administrator, the plugin works exactly as before from the Swing Administrator.
 
