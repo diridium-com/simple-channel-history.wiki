@@ -13,7 +13,9 @@ As a general guideline, a typical channel revision requires 10-100 KB of databas
 
 ## Pruning Old Revisions
 
-The prune function removes old revisions to reclaim database storage while preserving recent history.
+The prune function removes old revisions to reclaim database storage while preserving recent history. You can prune one item from its history list, or many channels and code templates at once by a rule.
+
+### Pruning One Item
 
 **Procedure:**
 
@@ -25,21 +27,49 @@ The prune function removes old revisions to reclaim database storage while prese
 
 4. Select **Prune older revisions**.
 
-<img src="images/7.jpg" alt="Prune context menu" width="600">
+<img src="images/prune-one-menu.png" alt="Prune context menu in the history list" width="600">
 
-5. A confirmation dialog appears indicating the number of revisions that will be deleted:
+5. A confirmation dialog appears indicating the number of history rows that will be deleted, for example "Delete 4 history rows older than Rev 6?":
 
-   <img src="images/8.jpg" alt="Prune confirmation dialog" width="350">
+   <img src="images/prune-one-confirm.png" alt="Prune confirmation dialog" width="300">
 
 6. Click **Yes** to proceed with the prune, or **No** to cancel.
 
-7. If confirmed, the system deletes all revisions older than the selected revision.
+7. If confirmed, the system deletes all history rows older than the selected revision.
 
-8. A confirmation message displays the number of revisions deleted.
+8. A confirmation message displays the number of rows deleted.
 
 9. The History Dialog refreshes to show the remaining revisions.
 
+The history list doesn't offer the prune menu item on an item's oldest row, since nothing is older. Pruning one item from its history list needs the manage channels or manage code templates permission.
+
 **Important:** Pruning is irreversible. Deleted revisions cannot be recovered except from database backups.
+
+### Pruning Many Items by a Rule
+
+The **Prune** sub-tab prunes many channels and code templates at once.
+
+1. Open **Settings** > **Channel History** > **Prune**. It lists the same channels and code templates as the Snapshots sub-tab.
+
+2. Select the items to prune.
+
+3. Pick a rule: **Keep the newest N revisions**, or **Delete revisions older than** a date.
+
+4. Click **Prune**. The plugin counts the history rows the rule would delete, shows the count, and deletes nothing until you confirm.
+
+<img src="images/prune-by-rule.png" alt="Prune sub-tab with four items selected and Keep the newest 3 revisions" width="800">
+
+<img src="images/prune-by-rule-confirm.png" alt="Prune confirmation counting history rows across channels and code templates" width="410">
+
+N counts revision numbers, so several rows with the same revision count as one. The **Delete revisions older than** rule deletes every history row created before the date, snapshots included, whatever its revision number. Neither rule deletes an item's newest history row.
+
+The list shows each item's **History rows**, the count a prune reduces, and its **Revisions**, the count the **Keep the newest N revisions** rule uses. See [Snapshots](Snapshots) for an example.
+
+Pruning by rule needs the **Prune History** permission when an authorization plugin such as Role-Based Access Control is installed. The lists also need manage channels or manage code templates. Each prune by rule writes an event; see [Administration](Administration).
+
+### Pruning a Large History
+
+On a large history, for example 100 channels with 512 revisions each and about 66,000 characters of XML per revision, pruning completes on every database, but it is slow on SQL Server, MySQL and Derby, and slowest on SQL Server. PostgreSQL and Oracle are much faster. On SQL Server, most of the time is the database deleting the stored XML. While a prune runs, channel saves wait on every database, because the prune keeps the engine lock each save needs. Saves go through when the prune finishes. With histories that large, prune a few channels at a time, or prune when nobody needs to save channels.
 
 ## Pruning Best Practices
 
@@ -71,7 +101,7 @@ Rather than pruning all channels uniformly, consider retaining longer history fo
 
 In addition to revision history, the plugin stores a final XML snapshot whenever a channel or code template is deleted. These snapshots also consume database storage.
 
-Deleted item snapshots can be individually purged from the **Deleted Items** settings panel. See [Deleted Items](Deleted-Items) for details.
+Deleted item snapshots can be purged one at a time, or several together, from the **Deleted Items** sub-tab under **Settings** > **Channel History**. See [Deleted Items](Deleted-Items) for details.
 
 ---
-[← Reverting](Reverting) | [Next: Deleted Items →](Deleted-Items)
+[← Reverting](Reverting) | [Next: Snapshots →](Snapshots)

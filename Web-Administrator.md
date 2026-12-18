@@ -18,7 +18,7 @@ Right-click a channel or code template, or use its tasks pane, and select **View
 - Double-click a revision to compare it with the previous one
 - Ctrl/Cmd-click two revisions, then **Show Diff**, to compare any two versions
 - Select a single older revision and click **Revert to Selected** to restore it
-- Right-click a revision for the prune option, which deletes all older revisions
+- Right-click a revision for the prune option, which deletes the history rows older than it
 
 ## Comparing Versions
 
@@ -26,9 +26,21 @@ Channel comparisons use the same decomposed component view as the Swing client: 
 
 The side-by-side panes render in the web administrator's Monaco diff viewer with inline highlighting. Script components are displayed with JavaScript syntax highlighting; everything else as XML. Code templates compare as a raw side-by-side diff.
 
-## Deleted Items
+## Channel History Settings Tab
 
-**Settings** > **Channel History: Deleted Items** provides the final-snapshot browser: filter by type, search by name, sort by any column, and view, diff, download, or purge a snapshot. Select two items of the same type to compare them.
+**Settings** > **Channel History** has three sub-tabs, as in the Swing Administrator: **Deleted Items**, **Snapshots** and **Prune**. A role sees only the sub-tabs it has permission to use.
+
+- **Deleted Items** is the final-snapshot browser: filter by type, search by name, sort by any column, and view, diff, download, or purge a snapshot. Select two items of the same type to compare them. Select several rows to purge them together. See [Deleted Items](Deleted-Items).
+- **Snapshots** records the current state of the channels and code templates you select. See [Snapshots](Snapshots).
+- **Prune** deletes old history rows from many items at once by a rule. See [Managing Storage](Managing-Storage).
+
+The Snapshots and Prune screens in the web administrator are built on Chris Gibson's Web Support plugin.
+
+<img src="images/web-snapshots.png" alt="Snapshots sub-tab in the web administrator" width="800">
+
+<img src="images/web-prune.png" alt="Prune sub-tab in the web administrator" width="800">
+
+<img src="images/web-deleted-items.png" alt="Deleted Items sub-tab in the web administrator with two rows selected" width="800">
 
 ---
 [← Getting Started](Getting-Started) | [Next: Comparing Versions →](Comparing-Versions)

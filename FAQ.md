@@ -8,7 +8,7 @@ A: No. History capture begins when the plugin is installed and the server is res
 
 **Q: Can I restore a deleted channel from history?**
 
-A: Yes. Starting with version 2.6.0, the plugin automatically saves a final XML snapshot when a channel or code template is deleted. Navigate to **Settings** > **Channel History: Deleted Items** to browse deleted items, download their XML, and re-import them into OIE. For versions prior to 2.6.0, deleted channels cannot be recovered from history.
+A: Yes. Starting with version 2.6.0, the plugin automatically saves a final XML snapshot when a channel or code template is deleted. Navigate to **Settings** > **Channel History** > **Deleted Items** to browse deleted items, download their XML, and re-import them into OIE. For versions prior to 2.6.0, deleted channels cannot be recovered from history.
 
 ---
 
@@ -98,13 +98,13 @@ A: When a channel or code template is deleted, the plugin saves a final XML snap
 
 **Q: Can I diff two deleted items?**
 
-A: Yes. In the Deleted Items settings panel, Ctrl+Click to select exactly two items of the same type (both channels or both code templates), then click **Show Diff**. The older item appears on the left and the newer on the right. Channel diffs use the decomposed component view; code template diffs use a raw XML comparison.
+A: Yes. In the Deleted Items sub-tab, Ctrl+Click to select exactly two items of the same type (both channels or both code templates), then click **Show Diff**. The older item appears on the left and the newer on the right. Channel diffs use the decomposed component view; code template diffs use a raw XML comparison.
 
 ---
 
 **Q: Is there a configuration option to limit the number of revisions kept?**
 
-A: No. The plugin does not have a setting to automatically cap the number of revisions retained. However, you can always prune older revisions manually. Open the history dialog for a channel or code template, select the oldest revision you want to keep, and click **Prune** to remove all earlier revisions.
+A: No. The plugin does not have a setting to automatically cap the number of revisions retained. You can prune older revisions by hand. Open the history dialog for a channel or code template, select the oldest revision you want to keep, and use **Prune older revisions** to remove all earlier history rows. To prune many channels and code templates at once, use **Settings** > **Channel History** > **Prune** (Prune by rule): keep the newest N revisions of each item, or delete the revisions older than a date. See [Managing Storage](Managing-Storage).
 
 ---
 [← Troubleshooting](Troubleshooting) | [Next: Quick Reference →](Quick-Reference)

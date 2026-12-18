@@ -60,8 +60,14 @@ Simple Channel History logs the following operations to the OIE Events panel:
 | Prune Code Template History | Old revisions were pruned from a code template's history |
 | Purge Deleted Channel | A deleted channel snapshot was permanently removed |
 | Purge Deleted Code Template | A deleted code template snapshot was permanently removed |
+| Snapshot Channels, Snapshot Code Templates | A snapshot request. One event per request, with the number of items written ("Channels snapshotted" or "Code templates snapshotted"), whether unchanged items were included, the number skipped as unchanged, the number that failed, and the names of the items written |
+| Prune by Rule | A prune by rule. One event per request, with the number of history rows deleted ("Channel history rows pruned" or "Code template history rows pruned"), the rule, the number of items affected, the number that failed, and the names of the items pruned. A preview writes no event |
+| Purge Several Deleted Items | Several deleted snapshots purged in one request. One event per request, with the number purged ("Deleted channel snapshots purged" or "Deleted code template snapshots purged") and their names |
+| Refused Request | The plugin refused a snapshot, prune by rule or purge of several items because the request named a channel outside the user's restrictions. The event's outcome is FAILURE, and it gives the action, the number of items named and, for channels, the IDs of the channels outside the restrictions |
 
-These events are visible in **Settings** > **Events** and include details such as the item name, ID, and the user who performed the action.
+These events are visible in **Settings** > **Events** and include details such as the item name, ID, and the user who performed the action. A snapshot, prune by rule or purge of several items writes its event with the outcome FAILURE when any item or chunk of the request fails.
+
+The plugin writes its events under the name "Simple Channel History". A request that Role-Based Access Control refuses for a missing permission leaves no event, because the engine writes none of its own for these requests.
 
 ---
 [← Deleted Items](Deleted-Items) | [Next: Troubleshooting →](Troubleshooting)

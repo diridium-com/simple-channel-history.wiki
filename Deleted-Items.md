@@ -12,7 +12,9 @@ When an item is deleted, the plugin:
 
 ## Accessing Deleted Items
 
-Navigate to **Settings** > **Channel History: Deleted Items** in OIE Administrator to open the Deleted Items panel.
+Navigate to **Settings** > **Channel History** in OIE Administrator and select the **Deleted Items** sub-tab. The Channel History tab also has the **Snapshots** and **Prune** sub-tabs; see [Snapshots](Snapshots) and [Managing Storage](Managing-Storage).
+
+<img src="images/deleted-items.png" alt="Deleted Items sub-tab with two channels selected for purging" width="800">
 
 ## The Deleted Items Table
 
@@ -62,13 +64,13 @@ The downloaded XML file can be re-imported into OIE using the standard channel o
 
 ## Purging Deleted Items
 
-To permanently remove a deleted item snapshot:
+To permanently remove deleted item snapshots:
 
-1. Select a single row in the table.
+1. Select one row, or several rows, in the table.
 2. Click **Purge**.
 3. Confirm the action in the confirmation dialog.
 
-**Important:** Purging is permanent and irreversible. The snapshot cannot be recovered after purging. Purge operations are logged as audit events in the OIE Events panel.
+**Important:** Purging is permanent and irreversible. The snapshot cannot be recovered after purging. Purge operations are logged as audit events in the OIE Events panel. Purging several rows together writes one event for the request.
 
 ## Permissions
 
@@ -79,7 +81,7 @@ Access to deleted items requires management-level permissions:
 | Deleted Channels | `CHANNELS_MANAGE` |
 | Deleted Code Templates | `CODE_TEMPLATES_MANAGE` |
 
-These permissions apply to all deleted item operations: viewing, downloading, diffing, and purging.
+These permissions apply to all deleted item operations: viewing, downloading, diffing, and purging one snapshot or several. For a user whose role restricts which channels they can see, the list leaves out snapshots of channels outside the restrictions. The plugin refuses such a user's purge of several snapshots outright if any of them is outside the restrictions or no longer exists.
 
 ## How It Works
 
@@ -92,4 +94,4 @@ The plugin detects deletions through OIE's `ChannelPlugin` and `CodeTemplateServ
 This ensures that the final state of every deleted item is preserved without accumulating orphaned revision history.
 
 ---
-[← Managing Storage](Managing-Storage) | [Next: Administration →](Administration)
+[← Snapshots](Snapshots) | [Next: Administration →](Administration)

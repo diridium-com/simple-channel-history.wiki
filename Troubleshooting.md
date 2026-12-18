@@ -11,7 +11,7 @@
 | Plugin not installed | Verify installation per the [Installation](Installation) page |
 | Plugin not enabled | Navigate to Settings > Extensions and enable the plugin |
 | Server not restarted | Restart OIE server after installation |
-| Channel never saved | History begins with the first save after plugin installation; older channels have no history until re-saved |
+| Channel never saved | History begins with the first save after plugin installation; older channels have no history until re-saved. Use **Settings** > **Channel History** > **Snapshots** to give existing items a first history row; see [Snapshots](Snapshots) |
 | Database tables not created | Check server logs for migration errors; verify database connectivity |
 
 ## Cannot Revert Channel
@@ -34,7 +34,13 @@
 | Cause | Solution |
 |-------|----------|
 | Only one revision exists | Cannot prune when only one revision exists |
-| Oldest revision selected | Select a newer revision; prune deletes revisions older than selected |
+| Oldest revision selected | The history list doesn't offer the menu item on an item's oldest row. Select a newer revision; prune deletes the history rows older than the selected one |
+
+## Prune Takes a Long Time
+
+**Symptom:** A prune of many items takes a long time, and saving a channel waits while it runs.
+
+**Explanation:** On a large history, a prune is slow on SQL Server, MySQL and Derby, and channel saves wait until it finishes. See [Managing Storage](Managing-Storage#pruning-a-large-history) for the details and what to do.
 
 ---
 [← Administration](Administration) | [Next: FAQ →](FAQ)

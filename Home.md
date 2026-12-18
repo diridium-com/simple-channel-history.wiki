@@ -1,6 +1,6 @@
 # Simple Channel and Code Template History
 
-**Version 2.9.0** | **For Open Integration Engine 4.7.0**
+**Version 2.10.0** | **For Open Integration Engine 4.7.0**
 
 > **Running an older OIE?** Each release loads only on the OIE version it was built for. For OIE 4.6.0, use [v2.8.1](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.8.1). For OIE 4.5.2, use [v2.6.2](https://github.com/diridium-com/simple-channel-history/releases/tag/v2.6.2), which is Swing Administrator only: the web administrator UI needs plugin 2.8.0 or later.
 
@@ -26,9 +26,11 @@ This capability addresses a critical need in integration environments where conf
 
 - **One-Click Revert**: Restore any channel or code template to a previous version with a single action. The system preserves the current version in history before applying the revert.
 
-- **Storage Management**: Prune old revisions to manage database storage while retaining recent history according to your retention requirements.
+- **Storage Management**: Prune old revisions to manage database storage while retaining recent history according to your retention requirements. Prune one item from its history list, or many channels and code templates at once by a rule: keep the newest N revisions, or delete revisions older than a date.
 
-- **Deleted Items Tracking**: When a channel or code template is deleted, a final XML snapshot is automatically saved, enabling recovery of accidentally removed items through the Deleted Items settings panel.
+- **Snapshots**: Record the current state of the channels and code templates you choose, so that items nobody has saved since the plugin was installed get a first history row. See [Snapshots](Snapshots).
+
+- **Deleted Items Tracking**: When a channel or code template is deleted, a final XML snapshot is automatically saved, enabling recovery of accidentally removed items through the Deleted Items sub-tab under **Settings** > **Channel History**.
 
 - **Database-Backed Storage**: All history data resides in the OIE database, ensuring that revision history is included in standard database backup procedures.
 
@@ -36,7 +38,7 @@ This capability addresses a critical need in integration environments where conf
 
 | Attribute | Value |
 |-----------|-------|
-| Plugin Version | 2.9.0 |
+| Plugin Version | 2.10.0 |
 | OIE Version | 4.7.0 |
 | Minimum Java Version | 17 |
 | Original Author | Kiran Ayyagari |

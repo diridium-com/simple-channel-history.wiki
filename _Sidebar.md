@@ -8,6 +8,7 @@
 * [[Comparing Versions]]
 * [[Reverting]]
 * [[Managing Storage]]
+* [[Snapshots]]
 * [[Deleted Items]]
 * [[Administration]]
 * [[Troubleshooting]]
