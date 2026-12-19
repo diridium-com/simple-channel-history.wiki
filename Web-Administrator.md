@@ -36,11 +36,5 @@ The side-by-side panes render in the web administrator's Monaco diff viewer with
 
 The Snapshots and Prune screens in the web administrator are built on Chris Gibson's Web Support plugin.
 
-<img src="images/web-snapshots.png" alt="Snapshots sub-tab in the web administrator" width="800">
-
-<img src="images/web-prune.png" alt="Prune sub-tab in the web administrator" width="800">
-
-<img src="images/web-deleted-items.png" alt="Deleted Items sub-tab in the web administrator with two rows selected" width="800">
-
 ---
 [← Getting Started](Getting-Started) | [Next: Comparing Versions →](Comparing-Versions)

@@ -14,7 +14,9 @@ When an item is deleted, the plugin:
 
 Navigate to **Settings** > **Channel History** in OIE Administrator and select the **Deleted Items** sub-tab. The Channel History tab also has the **Snapshots** and **Prune** sub-tabs; see [Snapshots](Snapshots) and [Managing Storage](Managing-Storage).
 
-<img src="images/deleted-items.png" alt="Deleted Items sub-tab with two channels selected for purging" width="800">
+<img src="images/deleted-items.png" alt="The Swing Administrator's Deleted Items sub-tab with two channels selected for purging" width="800">
+
+<img src="images/web-deleted-items.png" alt="The web administrator's Deleted Items sub-tab with the same two channels selected" width="800">
 
 ## The Deleted Items Table
 

@@ -57,7 +57,9 @@ The **Prune** sub-tab prunes many channels and code templates at once.
 
 4. Click **Prune**. The plugin counts the history rows the rule would delete, shows the count, and deletes nothing until you confirm.
 
-<img src="images/prune-by-rule.png" alt="Prune sub-tab with four items selected and Keep the newest 3 revisions" width="800">
+<img src="images/prune-by-rule.png" alt="The Swing Administrator's Prune sub-tab with four items selected and Keep the newest 3 revisions" width="800">
+
+<img src="images/web-prune.png" alt="The web administrator's Prune sub-tab with the same four items selected and Keep the newest 3 revisions" width="800">
 
 <img src="images/prune-by-rule-confirm.png" alt="Prune confirmation counting history rows across channels and code templates" width="410">
 

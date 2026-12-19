@@ -14,7 +14,9 @@ A snapshot writes an item's current state to its history as a new row. Take a sn
 
 3. Click **Snapshot**.
 
-<img src="images/snapshots.png" alt="Snapshots sub-tab listing channels and code templates" width="800">
+<img src="images/snapshots.png" alt="The Swing Administrator's Snapshots sub-tab listing channels and code templates" width="800">
+
+<img src="images/web-snapshots.png" alt="The web administrator's Snapshots sub-tab listing the same channels and code templates" width="800">
 
 The plugin skips an item whose history already has a row for its current revision, unless you tick **Include unchanged items**.
 
